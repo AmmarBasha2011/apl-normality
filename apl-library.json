@@ -1,0 +1,20 @@
+{
+  "name": "normality",
+  "package": "normality",
+  "version": "1.0.0",
+  "title": "مكتبة normality — مكتبة normality للغة APL للغة APL",
+  "description": "مكتبة normality للغة APL. كلمات عربية للغة APL تلف حزمة normality.",
+  "entry": "normality_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "normality"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "normality"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-normality"
+}
