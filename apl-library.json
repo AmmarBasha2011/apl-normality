@@ -3,7 +3,7 @@
  "package": "normality",
  "version": "1.0.0",
  "title": "مكتبة normality للغة APL",
- "description": "مكتبة normality للغة APL. كلمات عربية للغة APL تلف حزمة normality.",
+ "description": "تطبيع النصوص وتنقيتها بأسماء عربية: الترميز والتحويل إلى ASCII والروابط.",
  "entry": "normality_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
